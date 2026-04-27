@@ -43,6 +43,10 @@ __license__ = "MIT"
 __copyright__ = "Copyright 2015-2026 José Padilla"
 
 
+def get_version() -> str:
+    return __version__
+
+
 __all__ = [
     "PyJWS",
     "PyJWT",
@@ -52,6 +56,7 @@ __all__ = [
     "decode",
     "decode_complete",
     "encode",
+    "get_version",
     "get_unverified_header",
     "register_algorithm",
     "unregister_algorithm",
